@@ -142,33 +142,20 @@ G0001  NEG  LOR.FET -3.5156652  0.000374902  8   REGEX  00000000000018C09120  (o
 ----------------------------------------------------------------------------------------------------------------------
 </pre>
 
-Group
-    Internal grouping number specified after feature grouping with the <reduction_grouping> assignment 
-Dir.
-    Direction of association (either POSitive or NEGative)
-Method
-    Methods for evaluating statistical associations
-
-        LOR.FET: Log odds ratio, with P-value evaluated by Fisher's exact test.
-        AUC and AUROC2: Area under the receiver operating characterstic (ROC) curve.
-        SPEARMAN: Spearman's ρ
-
-Estimate
-    The statistical estimate specified by the method above
-P-value
-    P-value yielded by the above test
-N
-    Number of cases with mentions of Pattern in the corpus
-Type
-    Type of text pattern evaluated:
-
-        NGRAM: n-gram
-        REGEX: regular expression
-
-Occurrence profile
-    The hexadecimal ``heatmap'' indicating cases where the pattern is mentioned.
-Pattern
-    The pattern of text with type described by TYPE
+* Group - Internal grouping number specified after feature grouping with the <reduction_grouping> assignment 
+* Dir. - Direction of association (either POSitive or NEGative)
+* Method - Methods for evaluating statistical associations
+** LOR.FET: Log odds ratio, with P-value evaluated by Fisher's exact test.
+** AUC and AUROC2: Area under the receiver operating characterstic (ROC) curve.
+** SPEARMAN: Spearman's ρ
+* Estimate - The statistical estimate specified by the method above
+* P-value 
+* N - Number of cases with mentions of Pattern in the corpus
+* Type - Type of text pattern evaluated:
+** NGRAM: n-gram
+** REGEX: regular expression
+* Occurrence profile - The hexadecimal ``heatmap'' indicating cases where the pattern is mentioned.
+* Pattern - The pattern of text with type described by TYPE
 
 # Notes
 The text patterns discovered by TEPAPA are only mentions of text correlating to the variables of interest. While these patterns may provide informative ``leads'' for research, it should NOT be regarded as definitive clinical evidence without domain expert interepretation and careful validations.

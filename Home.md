@@ -178,4 +178,4 @@ Rigorous confirmatory studies downstream these exploratory analyses are ALWAYS R
 The full documentation with different usages will accompany the v1.0 release.
 
 ''Citing TEPAPA'':
-Lin, F., Pokorny, A., Teng, C., Epstein, R.J. **TEPAPA: a novel in silico feature learning pipeline for mining prognostic and associative factors from text- based electronic medical records.** ''Sci. Rep.'' 2017. doi:10.1038/s41598-017-07111-0
+Lin, F., Pokorny, A., Teng, C., Epstein, R.J. **TEPAPA: a novel in silico feature learning pipeline for mining prognostic and associative factors from text- based electronic medical records.** Sci. Rep. 2017. doi:10.1038/s41598-017-07111-0

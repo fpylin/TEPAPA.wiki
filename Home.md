@@ -1,4 +1,4 @@
-TEPAPA: Text-based Exploratory Pattern Analyser for Prognostic and Associative factor discovery (v0.9 - 02 Nov 2016)
+** TEPAPA: Text-based Exploratory Pattern Analyser for Prognostic and Associative factor discovery (v0.9 - 02 Nov 2016)**
 
 Home URL: http://www.tepapa-discoverer.org/
 

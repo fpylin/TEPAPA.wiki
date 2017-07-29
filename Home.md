@@ -3,7 +3,7 @@
 Home URL: http://www.tepapa-discoverer.org/
 
 # Overview
-TEPAPA is a feature learning pipeline that identifies differentiating patterns of text associated with an outcome of interest from a list of examples (i.e. supervised). It is purposely built to mine knowledge from electronic medical records (EMR) for generating hypotheses to drive scientific enquiries of the underlying biological/clinical process.
+TEPAPA is a ''feature learning'' pipeline that identifies differentiating patterns of text associated with an outcome of interest from a list of examples (i.e. supervised). It is purposely built to mine knowledge from electronic medical records (EMR) for generating hypotheses to drive scientific enquiries of the underlying biological/clinical process.
 
 Specifically, TEPAPA prioritises a list of candidate prognostic (e.g. factors that are associated with survival/adverse events of diseases) or disease-associated factors (e.g., risk factors or exposures) associated with a known clinical outcome, describing these variables as fragment of text (n-gram) or regular expressions.
 
@@ -176,3 +176,6 @@ The text patterns discovered by TEPAPA are only mentions of text correlating to 
 Rigorous confirmatory studies downstream these exploratory analyses are ALWAYS REQUIRED before reaching a scientific conclusion for healthcare decision making. Wrong interpretations and biases are well-known issues in EMR-based research.
 
 The full documentation with different usages will accompany the v1.0 release.
+
+# Citing TEPAPA:
+Lin, F., Pokorny, A., Teng, C., Epstein, R.J. **TEPAPA: a novel in silico feature learning pipeline for mining prognostic and associative factors from text- based electronic medical records.** ''Sci. Rep.'' 2017. doi:10.1038/s41598-017-07111-0

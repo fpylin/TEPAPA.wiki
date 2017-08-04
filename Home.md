@@ -1,6 +1,6 @@
 **TEPAPA: Text-based Exploratory Pattern Analyser for Prognostic and Associative factor discovery (v0.9 - 02 Nov 2016)**
 
-Home URL: http://www.tepapa-discoverer.org/
+Home URL: http://tepapadiscoverer.org/
 
 # Overview
 TEPAPA is a _feature learning_ pipeline that identifies differentiating patterns of text associated with an outcome of interest from a list of examples (i.e. supervised). It is purposely built to mine knowledge from electronic medical records (EMR) for generating hypotheses to drive scientific enquiries of the underlying biological/clinical process.
@@ -165,4 +165,4 @@ Rigorous confirmatory studies downstream these exploratory analyses are ALWAYS R
 The full documentation with different usages will accompany the v1.0 release.
 
 # Citing TEPAPA
-Lin, F., Pokorny, A., Teng, C., Epstein, R.J. **TEPAPA: a novel in silico feature learning pipeline for mining prognostic and associative factors from text- based electronic medical records.** Sci. Rep. 2017. doi:10.1038/s41598-017-07111-0
+Lin, F., Pokorny, A., Teng, C., Epstein, R.J. **TEPAPA: a novel in silico feature learning pipeline for mining prognostic and associative factors from text- based electronic medical records.** Sci Rep 2017; 7: 6918. doi:10.1038/s41598-017-07111-0

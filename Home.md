@@ -1,4 +1,4 @@
-**TEPAPA: Text-based Exploratory Pattern Analyser for Prognostic and Associative factor discovery (v0.9 - 02 Nov 2016)**
+**TEPAPA: Text-based Exploratory Pattern Analyser for Prognostic and Associative factor discovery (v0.99 - 7 September 2020)**
 
 Home URL: http://tepapadiscoverer.org/
 
@@ -60,11 +60,7 @@ To compile TEPAPA, you will need the following tools:
 
 Then extracting the source code:
 <pre>
-# tar zxvf TEPAPA-0.9.tar.gz
-</pre>
-Then run:
-<pre>
-# cd TEPAPA-0.9/src; make
+# cd src; make
 </pre>
 
 # Running TEPAPA - Quick Start Guide
@@ -115,11 +111,11 @@ For binary outcome variables (e.g. disease vs no disease), use 0 to indicate FAL
 1    cases/case0006.txt
      ...
 </pre> 
-For numeric outcome variables (e.g. survival), set the scores to reflect the clinical attribute of interest:
+For numeric variables, set the scores to reflect the clinical attribute of interest:
 <pre> 
-64   patients/case0001.txt      # case 1 survived 64 days 
-132  patients/case0002.txt      # case 2 survived 132 days 
-56   patients/case0003.txt      # case 3 survived 56 days 
+64   patients/case0001.txt      # case 1 score 64
+132  patients/case0002.txt      # case 2 score 132
+56   patients/case0003.txt      # case 3 score 56 
 245  patients/case0004.txt      # ... etc
 11   patients/case0005.txt
 15   patients/case0006.txt
@@ -127,9 +123,22 @@ For numeric outcome variables (e.g. survival), set the scores to reflect the cli
 </pre> 
 where ``cases000x.txt'' contain the raw EMR in plain text format.
 
-(Note that survival censoring is yet to be supported).
 
-Sample output
+For survival analysis, the number indicates duration of survival and whether an event have occurred is indicated by ">" or "=" (e.g., '>': alive '=': deceased). TEPAPA will automatically detects the format of case file.
+<pre> 
+=64   patients/case0001.txt      # case 1 survived 64 days 
+>132  patients/case0002.txt      # case 2 survived at least 132 days 
+=56   patients/case0003.txt      # case 3 survived 56 days 
+>245  patients/case0004.txt      # ... etc
+=11   patients/case0005.txt
+=15   patients/case0006.txt
+     ...
+</pre> 
+where ``cases000x.txt'' contain the raw EMR in plain text format.
+
+
+
+Sample output:
 <pre>
 ----------------------------------------------------------------------------------------------------------------------
 Group  Dir  Method  Estimate    P-value      N   Type   Occurrence profile    Pattern
@@ -163,6 +172,17 @@ The text patterns discovered by TEPAPA are only mentions of text correlating to 
 Rigorous confirmatory studies downstream these exploratory analyses are ALWAYS REQUIRED before reaching a scientific conclusion for healthcare decision making. Wrong interpretations and biases are well-known issues in EMR-based research.
 
 The full documentation with different usages will accompany the v1.0 release.
+
+# Release history
+
+Version 0.99  - 7 September, 2020
+  * Added survival analysis (logrank)
+  * Added option to specify minimum support required (-s) in exhaustive search
+  * Bug fixes
+
+Version 0.9   - 29 July, 2017
+  * Initial release - 02 Nov 2016
+
 
 # Citing TEPAPA
 Lin, F., Pokorny, A., Teng, C., Epstein, R.J. **TEPAPA: a novel in silico feature learning pipeline for mining prognostic and associative factors from text- based electronic medical records.** Sci Rep 2017; 7: 6918. doi:10.1038/s41598-017-07111-0
